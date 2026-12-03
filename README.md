@@ -1,5 +1,7 @@
 # Card Risk Economics Portfolio
 
+_Python | SQL | XGBoost | Isolation Forest | K-means and DBSCAN | MIT license_
+
 Five self-contained modules on large public consumer-credit and card data. Each one uses a different method and ties the model to a business decision and a dollar outcome, not just a metric. All code runs end to end from the data links below.
 
 **Read this first.** This is a personal portfolio, not employer work. Where a dataset is synthetic or a label is a proxy, I say so in the module. Dollar costs and margins are my own labeled assumptions, so trust model rankings and tradeoffs more than absolute dollar amounts. I report mixed and negative results as they came out.
@@ -11,6 +13,15 @@ Five self-contained modules on large public consumer-credit and card data. Each 
 | 3 | `m3_txn_fraud` | Real-time fraud decisioning (approve, step-up, decline) | Hand-written rules, Isolation Forest, XGBoost with velocity features, two-threshold policy | Sparkov card transactions, 1.85M (**synthetic**) |
 | 4 | `m4_bust_out` | Early-warning and behavior archetypes | Transparent bust-out rule, K-means, DBSCAN, supervised early-warning model | Home Credit card balances, 48.8k accounts with 24 months of history (real) |
 | 5 | `m5_early_default_loans` | First-party style early default, model selection by net value | SQL, decision tree on top XGBoost features, class-weighted and dollar-weighted XGBoost | Lending Club, 1.57M loans (real, loans not cards) |
+
+
+## Headline charts
+
+<p align="center"><img src="m1_roll_rates/outputs/roll_rates.png" alt="Roll rates and balance at risk" width="760"></p>
+<p align="center"><img src="m2_scorecard/outputs/scorecard.png" alt="Scorecard calibration and information value" width="760"></p>
+<p align="center"><img src="m3_txn_fraud/outputs/txn_fraud.png" alt="Transaction fraud capacity and net value" width="760"></p>
+<p align="center"><img src="m4_bust_out/outputs/bust_out.png" alt="Early-warning archetypes and methods" width="760"></p>
+<p align="center"><img src="m5_early_default_loans/outputs/model_selection_curves.png" alt="Early-default model selection by net value" width="760"></p>
 
 ## Module 1: roll rates and balance at risk
 **Question:** how many currently good accounts will become delinquent in 6 months, and how much balance is exposed?
@@ -65,3 +76,6 @@ python m3_txn_fraud/txn_fraud_decisioning.py
 python m4_bust_out/bust_out_clustering.py
 ```
 Raw data is not committed. Home Credit amounts are in local currency units, not dollars.
+
+## License
+MIT. See the LICENSE file. Data sources keep their own licenses.
