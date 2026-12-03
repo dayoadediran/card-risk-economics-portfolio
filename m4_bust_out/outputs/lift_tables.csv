@@ -1,0 +1,5 @@
+group,accounts,pct_of_accounts,any_dq_rate,base_any_dq_rate,lift_any_dq,severe_rate,base_severe_rate
+bust-out rule flag (all accounts),518,1.061,17.181,18.533,0.927,0.193,1.526
+DBSCAN outliers (test sample),489,2.504,16.36,4.317,3.79,6.544,0.358
+"Supervised model, top 10% (test)",1953,10.001,16.487,4.317,3.819,1.024,0.358
+bust-out rule flag (test),285,1.459,7.018,4.317,1.626,0.0,0.358

@@ -1,0 +1,6 @@
+score,bad,top_3_reason_codes
+525.0,1,"EXT_SOURCE_2, EXT_SOURCE_3, EXT_SOURCE_1"
+614.0,0,"EXT_SOURCE_3, emp_yrs, NAME_EDUCATION_TYPE"
+578.0,0,"EXT_SOURCE_1, NAME_EDUCATION_TYPE, term_months"
+594.0,0,"EXT_SOURCE_3, credit_to_goods, emp_yrs"
+540.0,0,"EXT_SOURCE_3, EXT_SOURCE_1, EXT_SOURCE_2"

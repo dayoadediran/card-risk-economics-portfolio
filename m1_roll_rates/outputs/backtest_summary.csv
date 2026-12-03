@@ -1,0 +1,8 @@
+,,actual_rate,forecast_rate,forecast_vs_actual,rank_AUC,balance_at_risk_error_pct
+entry,stale_chain,0.024,0.2001,8.3223,0.5,248.4508
+entry,walkforward_pooled,0.024,0.0496,2.0617,0.5857,-17.2212
+entry,walkforward_segmented,0.024,0.0389,1.6194,0.8465,90.3518
+severe,stale_chain,0.0013,0.0101,7.8289,0.5,1397.9622
+severe,walkforward_pooled,0.0013,0.0022,1.7483,0.5426,220.2024
+severe,walkforward_segmented,0.0013,0.0022,1.6874,0.6114,-28.4882
+entry,direct_xgboost_challenger,0.0242,0.0399,1.6478,0.8882,67.8744

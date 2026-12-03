@@ -1,0 +1,4 @@
+method,AUC_test
+Bust-out rule (binary),0.5048
+K-means cluster risk (cluster mean from train),0.7306
+Supervised logistic early-warning,0.7733

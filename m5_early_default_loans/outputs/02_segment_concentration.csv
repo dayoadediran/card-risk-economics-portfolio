@@ -1,0 +1,24 @@
+dim,val,n,bad,epd_rate_pct,lift,pct_of_epd_loss
+grade,G,10162,1099.0,10.81,4.73,4.1
+grade,F,35450,2829.0,7.98,3.49,9.9
+grade,E,106513,5731.0,5.38,2.35,18.3
+purpose,small_business,16372,732.0,4.47,1.96,2.3
+purpose,moving,10570,465.0,4.4,1.92,0.7
+grade,D,226518,8679.0,3.83,1.68,24.4
+purpose,medical,17663,650.0,3.68,1.61,1.2
+purpose,house,6708,233.0,3.47,1.52,0.6
+purpose,other,87675,2788.0,3.18,1.39,5.8
+verification,Verified,474668,14081.0,2.97,1.3,42.9
+purpose,major_purchase,32735,961.0,2.94,1.28,2.7
+term, 60 months,438370,12393.0,2.83,1.24,47.0
+purpose,vacation,10629,295.0,2.78,1.21,0.5
+purpose,debt_consolidation,913799,21368.0,2.34,1.02,62.3
+verification,Source Verified,627014,14546.0,2.32,1.01,40.5
+purpose,home_improvement,103485,2374.0,2.29,1.0,7.1
+grade,C,468767,10667.0,2.28,1.0,27.1
+term, 36 months,1131359,23489.0,2.08,0.91,53.0
+purpose,car,15796,283.0,1.79,0.78,0.5
+purpose,credit_card,351977,5633.0,1.6,0.7,16.1
+verification,Not Verified,468047,7255.0,1.55,0.68,16.6
+grade,B,463868,5539.0,1.19,0.52,13.0
+grade,A,258451,1338.0,0.52,0.23,3.3

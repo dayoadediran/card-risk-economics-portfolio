@@ -1,0 +1,4 @@
+,AUC_test,PR_AUC_test,frauds_caught_in_top_1pct
+Rules (5 hand-written),0.8395,0.244,0.487
+Isolation Forest (unsupervised),0.9069,0.0524,0.1749
+XGBoost (velocity + behavior),0.9991,0.9518,0.977

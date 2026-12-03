@@ -1,0 +1,11 @@
+,std_coef
+util_m1_3,0.031
+util_m4_9,0.13
+util_max12,0.367
+util_ramp,0.125
+atm_share,0.123
+pay_to_bal,-0.043
+pay_drop,0.001
+dq12,0.613
+draw12,0.033
+avgbal12,-0.011

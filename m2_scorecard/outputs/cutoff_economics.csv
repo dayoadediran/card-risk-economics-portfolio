@@ -1,0 +1,4 @@
+model,cutoff_pd,approval_rate_test,bad_rate_among_approved,profit_test,profit_per_applicant
+WoE logistic scorecard,0.1616,0.881,0.0582,4398102523.62,42906.6429
+XGBoost challenger,0.1632,0.8809,0.0563,4460566685.58,43516.0256
+Approve everyone (no model),,1.0,0.0798,4080175869.06,39805.0405

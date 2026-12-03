@@ -1,0 +1,6 @@
+review_cost,friction_cost,stop_rate,M0 incumbent (LC rate),M1 decision tree (top-8 features),M2 XGBoost,M3 XGBoost (dollar-weighted),winner
+40,150,0.5,13.55,13.57,13.38,18.27,M3 XGBoost (dollar-weighted)
+25,75,0.5,21.77,21.57,20.47,25.31,M3 XGBoost (dollar-weighted)
+75,300,0.5,5.9,5.29,6.26,10.04,M3 XGBoost (dollar-weighted)
+40,150,0.3,4.67,4.13,4.62,7.23,M3 XGBoost (dollar-weighted)
+40,150,0.7,25.77,24.8,24.61,31.36,M3 XGBoost (dollar-weighted)

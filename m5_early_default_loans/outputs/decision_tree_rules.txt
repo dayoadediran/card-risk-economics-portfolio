@@ -1,0 +1,46 @@
+|--- grade_n <= 2.50
+|   |--- int_rate <= 11.46
+|   |   |--- int_rate <= 7.89
+|   |   |   |--- int_rate <= 6.55
+|   |   |   |   |--- weights: [37395.00, 1505.48] class: 0
+|   |   |   |--- int_rate >  6.55
+|   |   |   |   |--- weights: [68716.00, 5547.35] class: 0
+|   |   |--- int_rate >  7.89
+|   |   |   |--- emp_length <= 0.00
+|   |   |   |   |--- weights: [9109.00, 2405.49] class: 0
+|   |   |   |--- emp_length >  0.00
+|   |   |   |   |--- weights: [173199.00, 23711.24] class: 0
+|   |--- int_rate >  11.46
+|   |   |--- home_ownership_MORTGAGE <= 0.50
+|   |   |   |--- grade_n <= 1.50
+|   |   |   |   |--- weights: [45067.00, 10963.79] class: 0
+|   |   |   |--- grade_n >  1.50
+|   |   |   |   |--- weights: [119812.00, 44886.08] class: 0
+|   |   |--- home_ownership_MORTGAGE >  0.50
+|   |   |   |--- term <= 48.00
+|   |   |   |   |--- weights: [99331.00, 27294.93] class: 0
+|   |   |   |--- term >  48.00
+|   |   |   |   |--- weights: [56675.00, 10701.97] class: 0
+|--- grade_n >  2.50
+|   |--- grade_n <= 4.50
+|   |   |--- home_ownership_MORTGAGE <= 0.50
+|   |   |   |--- grade_n <= 3.50
+|   |   |   |   |--- weights: [68717.00, 44018.80] class: 0
+|   |   |   |--- grade_n >  3.50
+|   |   |   |   |--- weights: [33359.00, 28669.49] class: 0
+|   |   |--- home_ownership_MORTGAGE >  0.50
+|   |   |   |--- grade_n <= 3.50
+|   |   |   |   |--- weights: [60360.00, 26967.65] class: 0
+|   |   |   |--- grade_n >  3.50
+|   |   |   |   |--- weights: [30935.00, 19243.90] class: 0
+|   |--- grade_n >  4.50
+|   |   |--- home_ownership_MORTGAGE <= 0.50
+|   |   |   |--- int_rate <= 24.94
+|   |   |   |   |--- weights: [8670.00, 10701.97] class: 1
+|   |   |   |--- int_rate >  24.94
+|   |   |   |   |--- weights: [4437.00, 7936.47] class: 1
+|   |   |--- home_ownership_MORTGAGE >  0.50
+|   |   |   |--- int_rate <= 24.80
+|   |   |   |   |--- weights: [7750.00, 6316.45] class: 0
+|   |   |   |--- int_rate >  24.80
+|   |   |   |   |--- weights: [4005.00, 4974.61] class: 1

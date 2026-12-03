@@ -1,0 +1,46 @@
+{
+  "M0 incumbent (LC rate)": {
+    "chosen_on_validation_pend_rate": 0.255,
+    "test_pend_rate": 0.2622240313362272,
+    "test_detection_rate": 0.5489795918367347,
+    "test_false_positive_rate": 0.2545215964258917,
+    "test_precision": 0.05476314684513888,
+    "test_loss_prevented_usd": 27836659.145,
+    "test_net_value_usd": 13549589.145,
+    "test_roc_auc": 0.7142391673862061,
+    "test_pr_auc": 0.06744664795867303
+  },
+  "M1 decision tree (top-8 features)": {
+    "chosen_on_validation_pend_rate": 0.165,
+    "test_pend_rate": 0.19006929870511183,
+    "test_detection_rate": 0.4607142857142857,
+    "test_false_positive_rate": 0.1827996039427567,
+    "test_precision": 0.06340512928537574,
+    "test_loss_prevented_usd": 23856484.055,
+    "test_net_value_usd": 13574554.055,
+    "test_roc_auc": 0.7113786352676655,
+    "test_pr_auc": 0.0618381596533528
+  },
+  "M2 XGBoost": {
+    "chosen_on_validation_pend_rate": 0.27,
+    "test_pend_rate": 0.2525348912474101,
+    "test_detection_rate": 0.5650510204081632,
+    "test_false_positive_rate": 0.24414051124274952,
+    "test_precision": 0.05852898043308803,
+    "test_loss_prevented_usd": 27091822.75,
+    "test_net_value_usd": 13375412.75,
+    "test_roc_auc": 0.73089100735437,
+    "test_pr_auc": 0.0749923862524175
+  },
+  "M3 XGBoost (dollar-weighted)": {
+    "chosen_on_validation_pend_rate": 0.24,
+    "test_pend_rate": 0.22161906064721054,
+    "test_detection_rate": 0.48494897959183675,
+    "test_false_positive_rate": 0.21454585321899294,
+    "test_precision": 0.057239209310028155,
+    "test_loss_prevented_usd": 30317062.87,
+    "test_net_value_usd": 18266992.87,
+    "test_roc_auc": 0.698609953151219,
+    "test_pr_auc": 0.0681915654732978
+  }
+}
