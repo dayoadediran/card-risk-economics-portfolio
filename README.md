@@ -4,7 +4,7 @@
 A credit card portfolio makes money on interchange fees and interest from good cardholders, and loses money when borrowers stop paying or when fraudsters hit an account. Running card risk well means making five connected decisions over an account's life: deciding who to approve at application, spotting fraud during live card swipes, watching early behavior for signs of trouble or **bust-out** (where an account builds trust, maxes out its credit limit, and walks away without paying), forecasting how many current accounts will slip into late payments (**roll rates**), and balancing losses against customer inconvenience.
 
 ## Objective
-This repository works through five self-contained card and consumer-credit modules on large public datasets, tying every model to an explicit business decision and dollar outcome (**net value** = losses prevented minus review/challenge costs minus customer-attrition cost from false alarms) rather than stopping at a ranking score.
+This repository works through five self-contained card and consumer-credit modules on large public datasets, tying every model to an explicit business decision and dollar outcome (**net value** = losses prevented minus review/challenge costs minus customer-attrition cost from false alerts) rather than stopping at a ranking score.
 
 **Read this first.** This is a personal portfolio, not employer work. Where a dataset is synthetic or a label is a proxy, I say so in the module. Dollar costs and margins are my own labeled assumptions, so trust model rankings and tradeoffs more than absolute dollar amounts. I report mixed and negative results as they came out.
 
